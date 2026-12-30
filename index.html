@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F6F0FA">
+<title>A little something for you 💜</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+<main>
+<section class="scene active" id="s1">
+  <svg class="garden corner"></svg>
+  <button class="env" id="env" aria-label="Open the envelope"><span class="back"></span><span class="card">for you 💜</span><span class="front"></span><span class="flap"></span><span class="seal">✿</span></button>
+  <h1>A little something for you...</h1>
+  <p>Tap the envelope</p>
+</section>
+<section class="scene" id="s2">
+  <svg class="garden" id="bloom" viewBox="0 0 360 330" role="img" aria-label="Purple flowers blooming"></svg>
+  <h2 class="late">Just a little something to brighten your day. 💜</h2>
+  <button class="btn late" data-go="s3">Continue</button>
+</section>
+<section class="scene" id="s3">
+  <h2 id="q">Are you happy today?</h2>
+  <p id="tease" aria-live="polite">&nbsp;</p>
+  <div class="choices"><button class="btn" id="yes">YES 💜</button><button class="btn alt" id="no">NO 🥺</button></div>
+  <button class="btn" id="after" data-go="s4" hidden>Continue</button>
+</section>
+<section class="scene" id="s4">
+  <p>One more thing before your birthday wish...</p>
+  <h2>Make a wish! 🎂</h2>
+  <div class="cake" id="cake">
+    <div class="candles"><i></i><i></i><i></i></div>
+    <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div><div class="plate"></div>
+  </div>
+  <button class="btn" id="blow">Blow the candles</button>
+  <h3 id="wish" hidden>May all your wishes come true. ✨</h3>
+  <button class="btn" id="else" hidden>There's something else for you...</button>
+</section>
+<section class="scene" id="s5">
+  <article class="paper" id="paper">
+<div id="letter">
+<p>To my favorite bedbug</p>
+<p>Happy Birthday</p>
+<p>Abu teywaraw mavavata ku ta forte kwavaw kumwan saya dawa pay pasinsyan muna. Since you're the most important person for the day, enjoy ka lang today and mi vava kapava HAHAHAHAHA dayku, today am i celebrate taw kavid maya tawu dawa thankyou du kapasuyut mud tawu sa makasinchad dimu, du kasidung mu an myan saw problema, du kayan mu daw an need namen su karamay and specially from me am du masaya tasaw kap isturya and mi raray and thankyou din du ka intindi mu pirmi dyaken.</p>
+<p>Congrats to another year a na survive mu vyay maya naka hardmode. I hope nu mawara pasaya days, weeks, months, years and so on am katurhan kas kasiyahan, kapaldohan and all the good things in the world na deserve mu para dimu. And an dinu man pakarapitan muntid vyay am kawyakan mavaw kayan maddao and maka appreciate dimu.</p>
+<p>May your wishes(except yung about sakin)come true and sanam du vayu aya chapter nu vyay mum mas mavid pa kesa du nakarahan sa and though sadly niumhes tanam masnek kava may reach out an myan need mu ta I'll always be happy to help.</p>
+<p>Kapsek kana daw, Happy Birthday ulit sayo and enjoy your special day as you deserve every moment of it.</p>
+<p class="sign">That one friend,<br>
+Awww</p>
+</div>
+  <button class="btn" id="more">Keep reading</button>
+  </article>
+</section>
+</main>
+<div id="player" hidden><span class="eq"><b></b><b></b><b></b></span><button id="play">Play</button><button id="mute">Mute</button></div>
+<audio id="song" src="assets/the-only-exception.mp3" loop preload="none"></audio>
+<script src="script.js"></script>
+</body>
+</html>
